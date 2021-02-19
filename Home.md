@@ -13,6 +13,6 @@
 | | boringssl server | cloudflare-go server | nss server | rustls server |
 |-|-|-|-|-|
 | **boringssl client** | | | | |
-| **cloudflare-go client** | | ech-accept, ech-reject | ech-accept, ech-reject | |
+| **cloudflare-go client** | dc | ech-accept, ech-reject | ech-accept, ech-reject | |
 | **nss client** | | ech-accept, ech-reject | ech-accept, ech-reject | |
 | **rustls client** | | | | |
